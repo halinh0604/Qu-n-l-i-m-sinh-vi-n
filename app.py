@@ -182,4 +182,4 @@ st.pyplot(fig)
 st.markdown("---")
 
 st.caption("Người tạo ứng dụng: Nguyễn Nữ Hà Linh")
-st.caption("MSSV: NHẬP MSSV CỦA BẠN")
+st.caption("MSSV: 044308003087")
